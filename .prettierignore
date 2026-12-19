@@ -1,0 +1,11 @@
+# Gerados automaticamente
+.next
+out
+build
+next-env.d.ts
+package-lock.json
+skills-lock.json
+
+# Skills de terceiros instaladas via `npx skills`
+.agents
+.claude
